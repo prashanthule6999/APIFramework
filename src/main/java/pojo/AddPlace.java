@@ -1,3 +1,4 @@
+//completed
 //AddPlace.java
 package pojo;
 
