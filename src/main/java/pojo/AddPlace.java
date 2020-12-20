@@ -1,5 +1,3 @@
-//completed
-//AddPlace.java
 package pojo;
 
 import java.util.List;

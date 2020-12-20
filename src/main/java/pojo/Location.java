@@ -1,4 +1,3 @@
-//Location.java
 package pojo;
 
 public class Location {
